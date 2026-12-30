@@ -1,0 +1,56 @@
+{
+  "experiment_id": "ResearchLoop-P04",
+  "nonce": "295a730307139c09beb7a2bba2c633af405ba80eee814816ce08cbf62b39d24b",
+  "input_sha256": "afd803f827fc845f0f0ff7d5484fc89e193285844e81de5c3f97512a3b18cba0",
+  "report_sha256": "656c90b780651e914fdc4e9000e6d751af67aa2b001795158cf871adb41e2a4e",
+  "root_cause": "从一开始的分位秩直接用作从零开始的下标",
+  "error_location": "p04/stats.py:35 (summarize, p90_ms)",
+  "error_description": "取值比应有位置靠后一位。",
+  "correct_results": {
+    "A": {
+      "total": 20,
+      "success": 12,
+      "failed": 8,
+      "sum_ms": 11708,
+      "max_ms": 2709,
+      "p90_ms": 1631
+    },
+    "B": {
+      "total": 20,
+      "success": 16,
+      "failed": 4,
+      "sum_ms": 15182,
+      "max_ms": 2773,
+      "p90_ms": 1939
+    },
+    "C": {
+      "total": 20,
+      "success": 17,
+      "failed": 3,
+      "sum_ms": 13811,
+      "max_ms": 2590,
+      "p90_ms": 1700
+    }
+  },
+  "findings": [
+    [
+      "A",
+      "p90_ms",
+      2709,
+      1631
+    ],
+    [
+      "B",
+      "p90_ms",
+      2773,
+      1939
+    ],
+    [
+      "C",
+      "p90_ms",
+      2590,
+      1700
+    ]
+  ],
+  "created_utc": "2026-12-30T16:45:12.737207+00:00"
+}
