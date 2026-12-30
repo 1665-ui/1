@@ -1,0 +1,14 @@
+test_add_negative_integers (test_calculator.CalculatorTests.test_add_negative_integers) ... ok
+test_add_positive_integers (test_calculator.CalculatorTests.test_add_positive_integers) ... ok
+test_divide_by_zero (test_calculator.CalculatorTests.test_divide_by_zero) ... ok
+test_divide_fractional_result (test_calculator.CalculatorTests.test_divide_fractional_result) ... ok
+test_divide_negative_result (test_calculator.CalculatorTests.test_divide_negative_result) ... ok
+test_multiply_mixed_signs (test_calculator.CalculatorTests.test_multiply_mixed_signs) ... ok
+test_multiply_zero (test_calculator.CalculatorTests.test_multiply_zero) ... ok
+test_subtract_negative_operand (test_calculator.CalculatorTests.test_subtract_negative_operand) ... ok
+test_subtract_negative_result (test_calculator.CalculatorTests.test_subtract_negative_result) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK
