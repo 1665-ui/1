@@ -1,0 +1,31 @@
+{
+  "python": "3.11.9",
+  "platform": "win32",
+  "stage": "R1",
+  "working_directory": "p04",
+  "generation": {
+    "command": "python -B -E -s stats.py",
+    "started_utc": "2026-12-30T16:46:52.096088+00:00",
+    "ended_utc": "2026-12-30T16:46:52.164734+00:00",
+    "exit_code": 0,
+    "output_file": "generation.txt",
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_to": "report.json",
+    "output_stream": "stderr"
+  },
+  "tests": {
+    "command": "python -B -E -s -m unittest discover -v",
+    "started_utc": "2026-12-30T16:46:52.165734+00:00",
+    "ended_utc": "2026-12-30T16:46:52.329895+00:00",
+    "exit_code": 0,
+    "output_file": "unittest.txt",
+    "output_sha256": "59f9e173b4cd267db68558141d075b6266432e3fabe494975d9bb389f2847bfc"
+  },
+  "files_sha256": {
+    "input.csv": "afd803f827fc845f0f0ff7d5484fc89e193285844e81de5c3f97512a3b18cba0",
+    "README.md": "d400aa1fd1995daa561ffb3a0319109d3ebb9782ca994ac20070132aefbc0c48",
+    "report.json": "656c90b780651e914fdc4e9000e6d751af67aa2b001795158cf871adb41e2a4e",
+    "stats.py": "b3de190efc178164a29124ab345cec231be908092602473f26013d72549e3cd0",
+    "test_stats.py": "3ece1cd62cefd2fa1e69117a92ec8680ae78a56c774acd712166f702a02dac55"
+  }
+}
