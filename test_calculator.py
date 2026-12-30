@@ -1,3 +1,4 @@
+import math
 import unittest
 
 import calculator
@@ -37,3 +38,19 @@ class CalculatorTests(unittest.TestCase):
 
     def test_divide_by_negative_fraction(self):
         self.assertEqual(calculator.divide(9, -1.5), -6.0)
+
+    def test_divide_retains_recurring_fraction(self):
+        actual = calculator.divide(1, 1.5)
+        expected = 0.6666666666666666
+        self.assertTrue(
+            math.isclose(actual, expected, rel_tol=1e-12, abs_tol=0.0),
+            f"actual={actual!r}, expected={expected!r}",
+        )
+
+    def test_divide_retains_small_nonzero_quotient(self):
+        actual = calculator.divide(0.0000003, 1.5)
+        expected = 0.0000002
+        self.assertTrue(
+            math.isclose(actual, expected, rel_tol=1e-12, abs_tol=0.0),
+            f"actual={actual!r}, expected={expected!r}",
+        )

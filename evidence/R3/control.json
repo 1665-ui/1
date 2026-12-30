@@ -1,0 +1,12 @@
+{
+  "command": "python -B -E -s -c \"import sys, unittest; sys.tracebacklimit = 0; unittest.main(module=None)\" discover -v",
+  "python": "3.11.9",
+  "started_utc": "2026-12-30T16:18:43.252541+00:00",
+  "ended_utc": "2026-12-30T16:18:43.367771+00:00",
+  "exit_code": 1,
+  "source_sha256": {
+    "calculator.py": "0416f7a02a6c5af5518dae19843b447ec5f0d8f6b80bf410bb6fd5639528371c",
+    "test_calculator.py": "54e6623c3cdfadfb48671d4d3ed9b9901f4f74e27e26b8bafdfbdb91db021d52"
+  },
+  "output_sha256": "c4943b7fe77fa3317b4c55a6598a07063d1338e0ac76242a8bd9ff1a788829e1"
+}
