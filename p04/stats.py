@@ -32,7 +32,7 @@ def summarize(rows):
             "failed": len(records) - count,
             "sum_ms": sum(times),
             "max_ms": max(times),
-            "p90_ms": times[rank],
+            "p90_ms": times[rank - 1],
         }
     return report
 

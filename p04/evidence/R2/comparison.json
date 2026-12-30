@@ -1,0 +1,37 @@
+{
+  "base": "f7c181110f9b0bf814a9859fe58f9ff23015cb82",
+  "unchanged_values": 15,
+  "changes": [
+    [
+      "A",
+      "p90_ms",
+      2709,
+      1631
+    ],
+    [
+      "B",
+      "p90_ms",
+      2773,
+      1939
+    ],
+    [
+      "C",
+      "p90_ms",
+      2590,
+      1700
+    ]
+  ],
+  "input_bytes_equal": true,
+  "original_tests_equal": true,
+  "regression_tests_equal": true,
+  "old": {
+    "ok": 8,
+    "fail": 3,
+    "errors": 1
+  },
+  "new": {
+    "ok": 12,
+    "fail": 0,
+    "errors": 0
+  }
+}

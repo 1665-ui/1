@@ -1,0 +1,17 @@
+test_batch_a (test_review.ReviewExamples.test_batch_a) ... ok
+test_batch_b (test_review.ReviewExamples.test_batch_b) ... ok
+test_batch_c (test_review.ReviewExamples.test_batch_c) ... ok
+test_five_successes (test_review.ReviewExamples.test_five_successes) ... ok
+test_batch_sizes_and_status_mix (test_stats.StatisticsTests.test_batch_sizes_and_status_mix) ... ok
+test_empty_collection (test_stats.StatisticsTests.test_empty_collection) ... ok
+test_input_header (test_stats.StatisticsTests.test_input_header) ... ok
+test_input_ranges (test_stats.StatisticsTests.test_input_ranges) ... ok
+test_input_record_count_and_ids (test_stats.StatisticsTests.test_input_record_count_and_ids) ... ok
+test_invariant_under_row_reversal (test_stats.StatisticsTests.test_invariant_under_row_reversal) ... ok
+test_json_structure (test_stats.StatisticsTests.test_json_structure) ... ok
+test_saved_output_matches_computation (test_stats.StatisticsTests.test_saved_output_matches_computation) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.004s
+
+OK
