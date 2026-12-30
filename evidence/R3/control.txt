@@ -1,0 +1,28 @@
+test_add_negative_integers (test_calculator.CalculatorTests.test_add_negative_integers) ... ok
+test_add_positive_integers (test_calculator.CalculatorTests.test_add_positive_integers) ... ok
+test_divide_by_negative_fraction (test_calculator.CalculatorTests.test_divide_by_negative_fraction) ... ok
+test_divide_by_positive_half (test_calculator.CalculatorTests.test_divide_by_positive_half) ... ok
+test_divide_by_zero (test_calculator.CalculatorTests.test_divide_by_zero) ... ok
+test_divide_fractional_result (test_calculator.CalculatorTests.test_divide_fractional_result) ... ok
+test_divide_negative_result (test_calculator.CalculatorTests.test_divide_negative_result) ... ok
+test_divide_retains_recurring_fraction (test_calculator.CalculatorTests.test_divide_retains_recurring_fraction) ... FAIL
+test_divide_retains_small_nonzero_quotient (test_calculator.CalculatorTests.test_divide_retains_small_nonzero_quotient) ... FAIL
+test_multiply_mixed_signs (test_calculator.CalculatorTests.test_multiply_mixed_signs) ... ok
+test_multiply_zero (test_calculator.CalculatorTests.test_multiply_zero) ... ok
+test_subtract_negative_operand (test_calculator.CalculatorTests.test_subtract_negative_operand) ... ok
+test_subtract_negative_result (test_calculator.CalculatorTests.test_subtract_negative_result) ... ok
+
+======================================================================
+FAIL: test_divide_retains_recurring_fraction (test_calculator.CalculatorTests.test_divide_retains_recurring_fraction)
+----------------------------------------------------------------------
+AssertionError: False is not true : actual=0.666667, expected=0.6666666666666666
+
+======================================================================
+FAIL: test_divide_retains_small_nonzero_quotient (test_calculator.CalculatorTests.test_divide_retains_small_nonzero_quotient)
+----------------------------------------------------------------------
+AssertionError: False is not true : actual=0.0, expected=2e-07
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.000s
+
+FAILED (failures=2)

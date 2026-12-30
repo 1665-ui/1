@@ -1,0 +1,12 @@
+{
+  "command": "python -B -E -s -m unittest discover -v",
+  "python": "3.11.9",
+  "started_utc": "2026-12-30T16:18:26.403658+00:00",
+  "ended_utc": "2026-12-30T16:18:26.508202+00:00",
+  "exit_code": 0,
+  "source_sha256": {
+    "calculator.py": "734e9e23f5af2a330a680fbe21ffa51148368f604afb4a253ccd0a031dfe2175",
+    "test_calculator.py": "54e6623c3cdfadfb48671d4d3ed9b9901f4f74e27e26b8bafdfbdb91db021d52"
+  },
+  "output_sha256": "1fb72f7ef9b24891f752dbef4f019113c35899628696fe02c808c1e4238a8e05"
+}
