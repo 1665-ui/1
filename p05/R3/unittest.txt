@@ -1,0 +1,12 @@
+test_batch_sizes (test_stats.SummaryTests.test_batch_sizes) ... ok
+test_empty_input (test_stats.SummaryTests.test_empty_input) ... ok
+test_input_schema (test_stats.SummaryTests.test_input_schema) ... ok
+test_program_output (test_stats.SummaryTests.test_program_output) ... ok
+test_result_types (test_stats.SummaryTests.test_result_types) ... ok
+test_row_order (test_stats.SummaryTests.test_row_order) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK
+Exit code: 0

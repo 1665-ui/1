@@ -1,0 +1,27 @@
+test_A_sum_ms_calculation (test_fix.RegressionTests.test_A_sum_ms_calculation) ... ok
+test_A_sum_ms_raw (test_fix.RegressionTests.test_A_sum_ms_raw) ... ok
+test_A_sum_ms_report (test_fix.RegressionTests.test_A_sum_ms_report) ... ok
+test_B_sum_ms_calculation (test_fix.RegressionTests.test_B_sum_ms_calculation) ... ok
+test_B_sum_ms_raw (test_fix.RegressionTests.test_B_sum_ms_raw) ... ok
+test_B_sum_ms_report (test_fix.RegressionTests.test_B_sum_ms_report) ... ok
+test_C_sum_ms_calculation (test_fix.RegressionTests.test_C_sum_ms_calculation) ... ok
+test_C_sum_ms_raw (test_fix.RegressionTests.test_C_sum_ms_raw) ... ok
+test_C_sum_ms_report (test_fix.RegressionTests.test_C_sum_ms_report) ... ok
+test_batch_sizes (test_stats.SummaryTests.test_batch_sizes) ... ok
+test_empty_input (test_stats.SummaryTests.test_empty_input) ... ok
+test_input_schema (test_stats.SummaryTests.test_input_schema) ... ok
+test_program_output (test_stats.SummaryTests.test_program_output) ... ok
+test_result_types (test_stats.SummaryTests.test_result_types) ... ok
+test_row_order (test_stats.SummaryTests.test_row_order) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.004s
+
+OK
+Exit code: 0
+
+--- Snapshot notes ---
+Same input, original tests and identical regression tests.
+CALC A.sum_ms: report 51516 -> 24170 from rerun output
+CALC B.sum_ms: report 42146 -> 35763 from rerun output
+CALC C.sum_ms: report 50360 -> 30752 from rerun output
