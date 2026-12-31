@@ -26,7 +26,7 @@ def summarize(rows):
             "total": len(records),
             "success": len(values),
             "failed": sum(ok == 0 for ok, ms in records),
-            "sum_ms": sum(ms for ok, ms in records),
+            "sum_ms": sum(values),
             "max_ms": max(values),
             "p90_ms": values[rank - 1],
         }
