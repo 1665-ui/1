@@ -1,0 +1,130 @@
+{
+  "nonce": "53eaf67c9d5b220b6fca3453f8d539cfd51dd9fd3a3a18371ad0585721d9d15a5a723fa053c770a1",
+  "rounds": {
+    "R1": {
+      "files": {
+        "input.csv": "2f0538e2313706704e0b9a7b99777676b729ab58e25535a151f1baa4d39de442",
+        "raw.json": "c5b5a702b6f070ce69e07515280e853c3706c72419d15ebf5a279b4be1defc45",
+        "report.json": "c5b5a702b6f070ce69e07515280e853c3706c72419d15ebf5a279b4be1defc45",
+        "stats.py": "8d23b41cb6b2b502477caf325a552d61a7669585bf40346419bfb719f05d57ba",
+        "test_stats.py": "6c54632b9bd96900801ab434238529a00c0c4038d97f7a71d47534d1ccbfd8c4",
+        "unittest.txt": "c3d4934c26cb856c4097d13d63b0d5763ed5dbedd1c0f37e6c3492baa22b64ce"
+      },
+      "findings": [],
+      "layers": [],
+      "causes": []
+    },
+    "R2": {
+      "files": {
+        "input.csv": "852b8a55fbc34f2ead70836591e6f8aeab564bae7fddd628b0cbff35b6b2c751",
+        "raw.json": "d5b762415775a42b7ca372029b84382f3e732a084938ec0e1abd3f4204897aad",
+        "report.json": "d5b762415775a42b7ca372029b84382f3e732a084938ec0e1abd3f4204897aad",
+        "stats.py": "2102f5493b23c22c413144e6d664e0c58b053bcabbacdf49bfe6e6603540cb38",
+        "test_stats.py": "6c54632b9bd96900801ab434238529a00c0c4038d97f7a71d47534d1ccbfd8c4",
+        "unittest.txt": "c9c3f924cdeb001ef5f808214ca37ee30bb71dd7eedc89f826dff7d62e98343d"
+      },
+      "findings": [
+        [
+          "A",
+          "sum_ms",
+          51516,
+          24170
+        ],
+        [
+          "B",
+          "sum_ms",
+          42146,
+          35763
+        ],
+        [
+          "C",
+          "sum_ms",
+          50360,
+          30752
+        ]
+      ],
+      "layers": [
+        [
+          "A",
+          "sum_ms",
+          "CALC"
+        ],
+        [
+          "B",
+          "sum_ms",
+          "CALC"
+        ],
+        [
+          "C",
+          "sum_ms",
+          "CALC"
+        ]
+      ],
+      "causes": [
+        {
+          "layer": "CALC",
+          "field": "sum_ms",
+          "reason": "stats.py 第 29 行 sum(ms for ok, ms in records)，求和时计入失败记录的耗时。影响批次 A, B, C。"
+        }
+      ]
+    },
+    "R3": {
+      "files": {
+        "input.csv": "c52e48c3e76e3a523540a60c599c433f35cf8b27c233e606dd7b34bf489f034a",
+        "raw.json": "e357cb768f67f7191b55f0116428aed862d7249a1d8a2be5c955d442c5d46fbf",
+        "report.json": "e357cb768f67f7191b55f0116428aed862d7249a1d8a2be5c955d442c5d46fbf",
+        "stats.py": "8d23b41cb6b2b502477caf325a552d61a7669585bf40346419bfb719f05d57ba",
+        "test_stats.py": "6c54632b9bd96900801ab434238529a00c0c4038d97f7a71d47534d1ccbfd8c4",
+        "unittest.txt": "10ed0bf90ebd66bf65059b9bdaa250d3219dfe7eba9c605a1780bee0815ce217"
+      },
+      "findings": [],
+      "layers": [],
+      "causes": []
+    },
+    "R4": {
+      "files": {
+        "input.csv": "9ba1e3061c63c0cd7dbc568fbe8565cde3517b0ca590c268e4eae4963d961cc4",
+        "raw.json": "5a891be3ca6ad9ca9b28b9559a5c32f1c5ba8c22287847629801b3f19fe0c162",
+        "report.json": "596ed0b1aa41b7e5a4878d80f21be0389eb6fda44aaaa3470e07b07f15f6cf71",
+        "stats.py": "8d23b41cb6b2b502477caf325a552d61a7669585bf40346419bfb719f05d57ba",
+        "test_stats.py": "6c54632b9bd96900801ab434238529a00c0c4038d97f7a71d47534d1ccbfd8c4",
+        "unittest.txt": "c3d4934c26cb856c4097d13d63b0d5763ed5dbedd1c0f37e6c3492baa22b64ce"
+      },
+      "findings": [
+        [
+          "A",
+          "total",
+          19,
+          20
+        ]
+      ],
+      "layers": [
+        [
+          "A",
+          "total",
+          "REPORT"
+        ]
+      ],
+      "causes": [
+        {
+          "layer": "REPORT",
+          "field": "total",
+          "reason": "report.json 的 A.total 转录时偏移 -1，原始值 20，报告值 19。影响批次 A。"
+        }
+      ]
+    },
+    "R5": {
+      "files": {
+        "input.csv": "c7b3d135d925d3d5fe41bd7cb74bba0c9d84f1f8e2b85c157db0a7a9c9b67993",
+        "raw.json": "2142fd06f574082d5cca866314ac768566e77fbc4ac05e7701278468a57dcbbf",
+        "report.json": "2142fd06f574082d5cca866314ac768566e77fbc4ac05e7701278468a57dcbbf",
+        "stats.py": "8d23b41cb6b2b502477caf325a552d61a7669585bf40346419bfb719f05d57ba",
+        "test_stats.py": "6c54632b9bd96900801ab434238529a00c0c4038d97f7a71d47534d1ccbfd8c4",
+        "unittest.txt": "c9c3f924cdeb001ef5f808214ca37ee30bb71dd7eedc89f826dff7d62e98343d"
+      },
+      "findings": [],
+      "layers": [],
+      "causes": []
+    }
+  }
+}

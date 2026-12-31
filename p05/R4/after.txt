@@ -1,0 +1,19 @@
+test_A_total_calculation (test_fix.RegressionTests.test_A_total_calculation) ... ok
+test_A_total_raw (test_fix.RegressionTests.test_A_total_raw) ... ok
+test_A_total_report (test_fix.RegressionTests.test_A_total_report) ... ok
+test_batch_sizes (test_stats.SummaryTests.test_batch_sizes) ... ok
+test_empty_input (test_stats.SummaryTests.test_empty_input) ... ok
+test_input_schema (test_stats.SummaryTests.test_input_schema) ... ok
+test_program_output (test_stats.SummaryTests.test_program_output) ... ok
+test_result_types (test_stats.SummaryTests.test_result_types) ... ok
+test_row_order (test_stats.SummaryTests.test_row_order) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.003s
+
+OK
+Exit code: 0
+
+--- Snapshot notes ---
+Same input, original tests and identical regression tests.
+REPORT A.total: report 19 -> 20 from original output

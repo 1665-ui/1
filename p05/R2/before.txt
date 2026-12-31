@@ -1,0 +1,72 @@
+test_A_sum_ms_calculation (test_fix.RegressionTests.test_A_sum_ms_calculation) ... FAIL
+test_A_sum_ms_raw (test_fix.RegressionTests.test_A_sum_ms_raw) ... FAIL
+test_A_sum_ms_report (test_fix.RegressionTests.test_A_sum_ms_report) ... FAIL
+test_B_sum_ms_calculation (test_fix.RegressionTests.test_B_sum_ms_calculation) ... FAIL
+test_B_sum_ms_raw (test_fix.RegressionTests.test_B_sum_ms_raw) ... FAIL
+test_B_sum_ms_report (test_fix.RegressionTests.test_B_sum_ms_report) ... FAIL
+test_C_sum_ms_calculation (test_fix.RegressionTests.test_C_sum_ms_calculation) ... FAIL
+test_C_sum_ms_raw (test_fix.RegressionTests.test_C_sum_ms_raw) ... FAIL
+test_C_sum_ms_report (test_fix.RegressionTests.test_C_sum_ms_report) ... FAIL
+test_batch_sizes (test_stats.SummaryTests.test_batch_sizes) ... ok
+test_empty_input (test_stats.SummaryTests.test_empty_input) ... ok
+test_input_schema (test_stats.SummaryTests.test_input_schema) ... ok
+test_program_output (test_stats.SummaryTests.test_program_output) ... ok
+test_result_types (test_stats.SummaryTests.test_result_types) ... ok
+test_row_order (test_stats.SummaryTests.test_row_order) ... ok
+
+======================================================================
+FAIL: test_A_sum_ms_calculation (test_fix.RegressionTests.test_A_sum_ms_calculation)
+----------------------------------------------------------------------
+AssertionError: 51516 != 24170
+
+======================================================================
+FAIL: test_A_sum_ms_raw (test_fix.RegressionTests.test_A_sum_ms_raw)
+----------------------------------------------------------------------
+AssertionError: 51516 != 24170
+
+======================================================================
+FAIL: test_A_sum_ms_report (test_fix.RegressionTests.test_A_sum_ms_report)
+----------------------------------------------------------------------
+AssertionError: 51516 != 24170
+
+======================================================================
+FAIL: test_B_sum_ms_calculation (test_fix.RegressionTests.test_B_sum_ms_calculation)
+----------------------------------------------------------------------
+AssertionError: 42146 != 35763
+
+======================================================================
+FAIL: test_B_sum_ms_raw (test_fix.RegressionTests.test_B_sum_ms_raw)
+----------------------------------------------------------------------
+AssertionError: 42146 != 35763
+
+======================================================================
+FAIL: test_B_sum_ms_report (test_fix.RegressionTests.test_B_sum_ms_report)
+----------------------------------------------------------------------
+AssertionError: 42146 != 35763
+
+======================================================================
+FAIL: test_C_sum_ms_calculation (test_fix.RegressionTests.test_C_sum_ms_calculation)
+----------------------------------------------------------------------
+AssertionError: 50360 != 30752
+
+======================================================================
+FAIL: test_C_sum_ms_raw (test_fix.RegressionTests.test_C_sum_ms_raw)
+----------------------------------------------------------------------
+AssertionError: 50360 != 30752
+
+======================================================================
+FAIL: test_C_sum_ms_report (test_fix.RegressionTests.test_C_sum_ms_report)
+----------------------------------------------------------------------
+AssertionError: 50360 != 30752
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.006s
+
+FAILED (failures=9)
+Exit code: 1
+
+--- Snapshot notes ---
+Original snapshot with the new regression tests.
+CALC A.sum_ms: observed 51516, expected 24170
+CALC B.sum_ms: observed 42146, expected 35763
+CALC C.sum_ms: observed 50360, expected 30752
