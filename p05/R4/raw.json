@@ -1,0 +1,26 @@
+{
+  "A": {
+    "total": 20,
+    "success": 17,
+    "failed": 3,
+    "sum_ms": 26839,
+    "max_ms": 3759,
+    "p90_ms": 3340
+  },
+  "B": {
+    "total": 20,
+    "success": 12,
+    "failed": 8,
+    "sum_ms": 28088,
+    "max_ms": 3889,
+    "p90_ms": 3470
+  },
+  "C": {
+    "total": 20,
+    "success": 15,
+    "failed": 5,
+    "sum_ms": 28964,
+    "max_ms": 3652,
+    "p90_ms": 3571
+  }
+}
